@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head><meta name="robots" content="noindex,nofollow">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#18110d">
+  <title>انتخاب نوع ورود | کافه رونق</title><meta name="description" content="سفارش و مدیریت رونق"><meta property="og:type" content="website"><meta property="og:title" content="انتخاب نوع ورود | کافه رونق"><meta property="og:description" content="سفارش و مدیریت رونق"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="انتخاب نوع ورود | کافه رونق"><meta name="twitter:description" content="سفارش و مدیریت رونق"><meta name="robots" content="noindex,nofollow">
+  <link rel="stylesheet" href=/ronagh-demo/app.css?v=2.6">
+  <link rel="preload" href=/ronagh-demo/assets/fonts/NotoSansArabic-Regular.woff2" as="font" type="font/woff2" crossorigin>
+  <script type="module" src=/ronagh-demo/access.js?v=2.6"></script>
+</head>
+<body class="access-page" data-type="cafe" data-slug="demo" data-name="کافه رونق"><div class="portfolio-demo-banner" role="note">نسخه نمایشی رونق | Portfolio demo — ثبت سفارش و پرداخت واقعی انجام نمی‌شود.</div>
+<main class="shell access-shell">
+  <header class="topbar access-topbar">
+    <a class="brand access-brand" href=/ronagh-demo/"><span class="brand-mark" id="accessBrandMark"></span><strong id="accessVenue"></strong></a>
+    <div class="controls"><select id="language"></select><button type="button" class="icon-button" id="theme"></button></div>
+  </header>
+  <a class="access-return" href=/ronagh-demo/"><span data-icon="back"></span><span data-t="changeVenue">انتخاب مجموعه دیگر</span></a>
+  <section id="roleChoices">
+    <div class="access-intro">
+      <h1 data-t="chooseRole">چطور می‌خواهید وارد شوید؟</h1>
+      <p data-t="chooseRoleHint">نوع دسترسی خود را انتخاب کنید.</p>
+    </div>
+    <div class="access-grid">
+      <article class="access-card access-card-customer">
+        <span class="access-emblem" data-icon="user"></span>
+        <h2 data-t="customer">مشتری</h2>
+        <p data-t="customerAccessHint">مشاهده منو و ثبت سفارش بدون نیاز به رمز عبور.</p>
+        <button type="button" class="primary access-continue" id="customerContinue"><span data-t="continueCustomer">ورود به منو</span><span data-icon="back" class="access-next"></span></button>
+      </article>
+      <article class="access-card access-card-owner">
+        <span class="access-emblem" data-icon="shield"></span>
+        <h2 data-t="owner">کارفرما</h2>
+        <p data-t="ownerAccessHint">ورود با رمز مدیریت مجموعه و دسترسی به داشبورد.</p>
+        <button type="button" class="secondary access-continue" id="ownerContinue"><span>پیش‌نمایش پنل مدیریت • Admin preview</span><span data-icon="back" class="access-next"></span></button>
+      </article>
+    </div>
+    <p class="error" role="alert" id="roleError" hidden></p>
+  </section>
+  <section class="access-form-panel" id="ownerPanel" hidden>
+    <button type="button" class="access-return" id="backRoles"><span data-icon="back"></span><span data-t="chooseRoleAgain">بازگشت به انتخاب نقش</span></button>
+    <div class="access-form-heading"><span class="access-emblem compact" data-icon="lock"></span><div><h1 data-t="ownerLogin">ورود کارفرما</h1><p id="ownerVenue"></p></div></div>
+    <p class="access-instruction" data-t="ownerLoginHint">رمز مدیریت همین مجموعه را وارد کنید.</p>
+    <form id="ownerLoginForm">
+      <label class="field"><span data-t="ownerPassword">رمز عبور مدیریت</span><input disabled  id="ownerPassword" type="password" autocomplete="current-password" maxlength="128" required></label>
+      <p class="error" id="ownerLoginError" role="alert" hidden></p>
+      <button type="submit" class="primary full" id="ownerLoginSubmit"><span data-icon="lock"></span><span data-t="signIn">ورود</span></button>
+    </form>
+    <div class="access-form-footer"><button type="button" class="quiet" id="openActivation" data-t="activateOwner">تعیین رمز برای اولین بار / بازیابی رمز</button></div>
+  </section>
+  <section class="access-form-panel" id="activationPanel" hidden>
+    <button type="button" class="access-return" id="backLogin"><span data-icon="back"></span><span data-t="back">بازگشت</span></button>
+    <div class="access-form-heading"><span class="access-emblem compact" data-icon="shield"></span><div><h1 data-t="activateTitle">فعال‌سازی حساب کارفرما</h1><p id="activationVenue"></p></div></div>
+    <p class="access-instruction" data-t="activationHint">با کد دعوت خصوصی مجموعه، رمز عبور مدیریت خود را تعیین کنید.</p>
+    <form id="activationForm">
+      <label class="field"><span data-t="activationCode">کد فعال‌سازی خصوصی</span><input disabled  type="password" id="activationCode" autocomplete="off" dir="ltr" spellcheck="false" maxlength="200" required></label>
+      <label class="field"><span data-t="newOwnerPassword">رمز عبور جدید (حداقل ۱۲ کاراکتر)</span><input disabled  type="password" id="newOwnerPassword" autocomplete="new-password" minlength="12" maxlength="128" required></label>
+      <label class="field"><span data-t="confirmOwnerPassword">تکرار رمز عبور</span><input disabled  type="password" id="confirmOwnerPassword" autocomplete="new-password" minlength="12" maxlength="128" required></label>
+      <p class="error" id="activationError" role="alert" hidden></p>
+      <button type="submit" class="primary full" id="activationSubmit"><span data-icon="check"></span><span data-t="activateSubmit">تعیین رمز و ورود</span></button>
+    </form>
+    <p class="access-private-note" data-t="activationPrivate">اگر کد ندارید، از مدیر سامانه رونق لینک خصوصی فعال‌سازی را دریافت کنید.</p>
+  </section>
+</main>
+<div class="toast" id="toast" role="status"></div>
+</body>
+</html>

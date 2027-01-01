@@ -1,0 +1,44 @@
+<!doctype html><html lang="fa" dir="rtl"><head><meta name="robots" content="noindex,nofollow"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#18110d"><title>منوی آنلاین کافه رونق | رونق</title><meta name="description" content="منو، دسته‌بندی، قیمت و ثبت سفارش در کافه رونق"><meta property="og:type" content="website"><meta property="og:title" content="منوی آنلاین کافه رونق | رونق"><meta property="og:description" content="منو، دسته‌بندی، قیمت و ثبت سفارش در کافه رونق"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="منوی آنلاین کافه رونق | رونق"><meta name="twitter:description" content="منو، دسته‌بندی، قیمت و ثبت سفارش در کافه رونق"><meta name="robots" content="index,follow"><link rel="stylesheet" href=/ronagh-demo/app.css?v=2.6"><script type="module" src=/ronagh-demo/menu.js?v=2.6"></script></head><body class="menu-page" data-type="cafe" data-slug="demo" data-name="کافه رونق"><div class="portfolio-demo-banner" role="note">نسخه نمایشی رونق | Portfolio demo — ثبت سفارش و پرداخت واقعی انجام نمی‌شود.</div><main class="shell menu-shell" id="home">
+<header class="topbar"><a href=/ronagh-demo/" class="brand"><span class="brand-mark" data-icon="brand"></span><strong id="venueName"></strong></a><div class="desktop-links"><a href="#products" data-t="menu"></a><button class="link-button" id="desktopOrders" data-t="orders"></button></div><div class="controls"><select id="language"></select><button class="icon-button" id="theme"></button><button class="icon-button" id="profileButton" type="button" aria-label="حساب کاربری"><span data-icon="user"></span></button><button class="cart-header secondary" id="headerCart"><span data-icon="cart"></span><span data-t="cart"></span><b id="cartCount">۰</b></button></div></header>
+<section id="ownerAccess" class="owner-access" hidden></section>
+<section class="hero"><div><p class="eyebrow" data-t="welcome"></p><h1 id="heroTitle"></h1><p id="venueInfo"></p><p id="closedNotice" class="notice" hidden data-t="orderingClosed"></p></div><section class="hero-feature" id="heroFeature" hidden aria-roledescription="carousel"><div id="heroSlide" class="hero-slide"></div><div class="hero-controls" id="heroControls"><button type="button" class="hero-arrow" id="heroPrev"><span data-icon="right"></span></button><div id="heroDots" class="hero-dots"></div><button type="button" class="hero-arrow" id="heroNext"><span data-icon="left"></span></button><button type="button" class="hero-arrow" id="heroPause"><span data-icon="pause"></span></button></div></section></section>
+<section class="search-section"><form class="search-area" id="searchForm"><span data-icon="search"></span><input type="search" data-placeholder="search" id="searchInput" autocomplete="off"><button type="button" class="secondary" id="filterToggle" aria-expanded="false"><span data-icon="filter"></span><span data-t="filter"></span></button></form><div class="filter-panel glass" id="filterPanel" hidden><label><input id="availableOnly" type="checkbox"> <span data-t="available"></span></label><label><input id="discountOnly" type="checkbox"> <span data-t="discounted"></span></label><label><span data-t="maxPrice"></span><input id="maxPrice" type="number" min="0" step="1000"></label><label><span data-t="sort"></span><select id="sort"><option value="normal" data-t="normal"></option><option value="low" data-t="low"></option><option value="high" data-t="high"></option></select></label><button class="secondary" id="resetFilters" type="button" data-t="reset"></button></div></section>
+<nav id="categories" class="categories" aria-label="Categories"></nav><section id="offers" class="offers" hidden><div class="section-title"><h2 data-t="offers"></h2></div><div class="offer-grid" id="offerGrid"></div></section><section id="products"><div class="section-title"><h2 data-t="products"></h2><span id="resultsCount" class="muted"></span></div><div class="product-grid" id="productGrid"><p data-t="loading"></p></div><p class="empty" id="empty" hidden data-t="empty"></p></section><footer class="venue-footer" id="contact" role="contentinfo">
+ <div class="footer-main">
+  <div class="footer-identity">
+   <a class="footer-brand" href="#home"><span class="brand-mark footer-mark" data-icon="brand"></span><span class="footer-brand-text"><strong id="footerName"></strong><small>RONAGH</small></span></a>
+   <p class="footer-tagline" id="footerTagline"></p>
+   <div class="footer-status" id="footerStatus" hidden><span class="footer-status-dot" aria-hidden="true"></span><span id="footerStatusText"></span></div>
+  </div>
+  <div class="footer-links">
+   <h2 data-t="quickLinks"></h2>
+   <ul>
+    <li><a href="#products"><span data-icon="menu"></span><span data-t="menu"></span></a></li>
+    <li id="footerOfferLink" hidden><button type="button" id="footerOffers"><span data-icon="discount"></span><span data-t="offers"></span></button></li>
+    <li><button type="button" id="footerOrders"><span data-icon="receipt"></span><span data-t="orders"></span></button></li>
+    <li><button type="button" id="footerFavorites"><span data-icon="heart"></span><span data-t="favorites"></span></button></li>
+   </ul>
+  </div>
+  <div class="footer-contact">
+   <h2 data-t="contactVenue"></h2>
+   <ul class="footer-details">
+    <li id="footerPhoneRow" hidden><span class="footer-detail-icon" data-icon="phone"></span><div><small data-t="phone"></small><a id="footerPhone" dir="ltr"></a></div></li>
+    <li id="footerAddressRow" hidden><span class="footer-detail-icon" data-icon="pin"></span><div><small data-t="address"></small><span id="footerAddress" dir="auto"></span></div></li>
+    <li id="footerHoursRow" hidden><span class="footer-detail-icon" data-icon="clock"></span><div><small data-t="hours"></small><span id="footerHours" dir="ltr"></span></div></li>
+   </ul>
+   <p class="footer-no-contact muted" id="footerNoContact" data-t="noContactInfo" hidden></p>
+  </div>
+  <div class="footer-help">
+   <h2 data-t="footerHelp"></h2>
+   <p data-t="footerFeedbackText"></p>
+   <button type="button" class="footer-feedback" id="footerFeedback"><span data-icon="feedback"></span><span data-t="sendFeedback"></span></button>
+  </div>
+ </div>
+ <div class="footer-bottom">
+  <span class="footer-copyright" id="footerCopyright"></span>
+  <a class="footer-switch" href=/ronagh-demo/"><span data-icon="globe"></span><span data-t="changeVenue"></span></a>
+  <a class="back-to-top" href="#home"><span data-t="backToTop"></span><span data-icon="up"></span></a>
+ </div>
+<button type="button" class="quiet privacy-link" id="privacyButton" data-t="privacy">حریم خصوصی و شرایط استفاده</button></footer></main>
+<nav class="bottom-nav"><a href="#home"><span data-icon="home"></span><small data-t="home"></small></a><a href="#products"><span data-icon="menu"></span><small data-t="menu"></small></a><button id="favoritesButton"><span data-icon="heart"></span><small data-t="favorites"></small></button><button id="ordersButton"><span data-icon="receipt"></span><small data-t="orders"></small></button><button id="feedbackButton"><span data-icon="feedback"></span><small data-t="feedback"></small></button><button id="mobileCart"><span data-icon="cart"></span><small data-t="cart"></small><b id="mobileCount"></b></button></nav>
+<dialog id="dialog"><div class="dialog-head"><h2 id="dialogTitle"></h2><button class="icon-button" id="closeDialog" aria-label="Close"><span data-icon="close"></span></button></div><div id="dialogBody"></div></dialog><div class="toast" id="toast" role="status"></div></body></html>
